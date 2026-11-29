@@ -6,7 +6,7 @@
 
 An end-to-end e-commerce analytics project that takes a relational SQL dataset (Customers, Orders, Products, Sales) through to a 3-page interactive Power BI dashboard. The same analytical logic is implemented twice, once in SQL and once in DAX, to show both skill sets working toward the same business questions.
 
-**Dataset:** sample e-commerce data (not a real business). Analysis covers January 1 to September 30, 2021. October 1–24 was excluded as an incomplete month so that monthly trends are comparable. No rows were added or changed.
+**Dataset:** sample e-commerce data (not a real business), from the Kaggle dataset ["Bisnis Clothing Database Customer"](https://www.kaggle.com/datasets/muhammadrizkishofari/bisnis-clothing-database-customer) (four tables: customers, orders, products, sales). The IDs in the customers, orders and sales tables are not continuous, so the data appears to be a subset of a larger set; all relationships between the tables are intact. Analysis covers January 1 to September 30, 2021. October 1–24 was excluded as an incomplete month so that monthly trends are comparable. No rows were added or changed.
 
 ```text
 Raw E-Commerce Dataset
@@ -301,6 +301,7 @@ E-Commerce-Analytics-Dashboard
 ## ⚠️ Limitations
 
 - Sample dataset covering nine months, so month-over-month changes are noisy.
+- IDs in the customers, orders and sales tables have large gaps (for example, 389 customers with IDs up to 1000), so the data appears to be a subset of a larger dataset. Results describe this dataset only, not a complete business record.
 - No cost or profit data, so all results are about revenue, not profit.
 - No marketing data and no history before January 2021, so the causes of the March peak and the August to September decline cannot be determined.
 
